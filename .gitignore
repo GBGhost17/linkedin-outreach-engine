@@ -1,0 +1,22 @@
+﻿# Python & Môi trường ảo
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node & Frontend Build
+frontend/node_modules/
+frontend/dist/
+
+# Dữ liệu nhạy cảm & Phiên đăng nhập (TUYỆT ĐỐI KHÔNG PUSH)
+.env
+credentials.json
+linkedin_state.json
+runtime_config.json
+bot_logs.txt
+
+# IDE & Tools
+.vscode/
+.idea/
+.agents/
+.claude/
